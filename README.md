@@ -647,7 +647,7 @@ The original WordCamp Central story also appeared on **61 other websites**. The 
     </tr>
     <tr>
       <td align="center">61</td>
-      <td><a href="https://www.holybible.it/2026/11/06/wordcamp-central-a-shoutout-to-meahadi-hasan-from-the-classroom-to-the-global-wordpress-community/">Holy Bible</a></td>
+      <td><a href="https://www.holybible.it/2026/11/06/wordcamp-central-a-shoutout-to-meahadi-hasan-from-the-classroom-to-the-global-wordpress-community">Holy Bible</a></td>
       <td>Website / blog</td>
     </tr>
   </tbody>
