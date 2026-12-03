@@ -7,7 +7,7 @@
 A personal archive of my **WordPress Credits journey**, **WordCamp Central feature**, and **international article republications**.
 
 [![Original Feature](https://img.shields.io/badge/Original_Feature-1-21759B?style=for-the-badge)](https://central.wordcamp.org/news/2026/11/a-shoutout-to-meahadi-hasan-from-the-classroom-to-the-global-wordpress-community/)
-[![Official WordPress Listings](https://img.shields.io/badge/Official_WordPress_Listings-2-3858A7?style=for-the-badge)](#official-wordpress-presence)
+[![Official WordPress References](https://img.shields.io/badge/Official_WordPress_References-2-3858A7?style=for-the-badge)](#official-wordpress-presence)
 [![International Republications](https://img.shields.io/badge/International_Republications-61-147D64?style=for-the-badge)](#international-republications)
 
 **Original publication: November 6, 2026** · **Archive updated: December 3, 2026**
@@ -33,12 +33,12 @@ This repository brings together that original feature, its appearances on offici
 | Publication type | Count | Details |
 | :--- | :---: | :--- |
 | **Original feature** | **1** | WordCamp Central |
-| **Official WordPress listings** | **2** | WordPress.org Planet and Make WordPress |
+| **Official WordPress references** | **2** | Make WordPress and WordCamp Central Archive |
 | **International republications** | **61** | Distinct third-party article pages |
 | **Total WordCamp Central article pages** | **62** | Original feature + 61 republications |
 | **Additional media coverage** | **1** | WPTips (separately written article) |
 
-*The two official listing pages are not counted as separate articles. Third-party republications reproduce the original story rather than constituting independent news reporting. The WPTips article is listed separately and is not included in the 62 WordCamp Central article pages.*
+*The two official reference pages are not counted as separate articles. Third-party republications reproduce the original story rather than constituting independent news reporting. The WPTips article is listed separately and is not included in the 62 WordCamp Central article pages.*
 
 ## Contents
 
@@ -46,7 +46,7 @@ This repository brings together that original feature, its appearances on offici
 - [Publication Overview](#publication-overview)
 - [Official WordPress Presence](#official-wordpress-presence)
 - [Original WordCamp Central Feature](#01--original-wordcamp-central-feature)
-- [Official WordPress Listings](#02--official-wordpress-listings)
+- [Official WordPress Listings & Archive](#02--official-wordpress-listings--archive)
 - [International Republications](#international-republications)
 - [Additional Media Coverage](#additional-media-coverage)
 - [WordPress Credits & Contributions](#wordpress-credits--contributions)
