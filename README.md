@@ -8,9 +8,9 @@ A personal archive of my **WordPress Credits journey**, **WordCamp Central featu
 
 [![Original Feature](https://img.shields.io/badge/Original_Feature-1-21759B?style=for-the-badge)](https://central.wordcamp.org/news/2026/11/a-shoutout-to-meahadi-hasan-from-the-classroom-to-the-global-wordpress-community/)
 [![Official WordPress References](https://img.shields.io/badge/Official_WordPress_References-2-3858A7?style=for-the-badge)](#official-wordpress-presence)
-[![Verified Republications](https://img.shields.io/badge/Verified_Republications-48-147D64?style=for-the-badge)](#international-republications)
+[![International Republications](https://img.shields.io/badge/International_Republications-48-147D64?style=for-the-badge)](#international-republications)
 
-**Original publication: November 6, 2026** · **Archive updated: December 3, 2026** · **Last link verification: December 3, 2026**
+**Original publication: November 6, 2026** · **Archive updated: December 3, 2026**
 
 [**Read the Original WordCamp Central Feature**](https://central.wordcamp.org/news/2026/11/a-shoutout-to-meahadi-hasan-from-the-classroom-to-the-global-wordpress-community/)
 
