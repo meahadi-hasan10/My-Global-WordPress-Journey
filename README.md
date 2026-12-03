@@ -68,13 +68,13 @@ This repository brings together that original feature, its appearances on offici
 | **Published** | November 6, 2026 |
 | **Focus** | WordPress Credits, open-source contributions, and community engagement |
 
-### 02 · Official WordPress Listings
+### 02 · Official WordPress Listings & Archive
 
-1. **[WordPress.org Planet — Feature Listing](https://planet.wordpress.org/#:~:text=A%20Shoutout%20to%20Meahadi%20Hasan)**  
-   The WordPress community's official feed aggregator, featuring the original WordCamp Central story.
-
-2. **[Make WordPress — Latest Posts](https://make.wordpress.org/latest/#:~:text=A%20Shoutout%20to%20Meahadi%20Hasan)**  
+1. **[Make WordPress — Latest Posts](https://make.wordpress.org/latest/#:~:text=A%20Shoutout%20to%20Meahadi%20Hasan)**  
    The official WordPress project updates index, where the feature appeared under WordPress Central.
+
+2. **[WordCamp Central — November 2026 Archive](https://central.wordcamp.org/news/2026/11/#:~:text=A%20Shoutout%20to%20Meahadi%20Hasan)**  
+   The official monthly archive containing the original feature published on November 6, 2026.
 
 ## International Republications
 
